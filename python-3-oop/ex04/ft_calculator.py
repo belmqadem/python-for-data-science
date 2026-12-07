@@ -1,5 +1,5 @@
 class calculator:
-    """A calculator class that performs arithmetic operations on a list of values."""
+    """A calculator class that performs arithmetic operations on a list."""
 
     @staticmethod
     def dotproduct(V1: list[float], V2: list[float]) -> None:
@@ -9,9 +9,11 @@ class calculator:
     @staticmethod
     def add_vec(V1: list[float], V2: list[float]) -> None:
         """Method to add two vectors."""
-        print(f"Add Vector is : {[float(x) + float(y) for x, y in zip(V1, V2)]}")
+        res = [float(x) + float(y) for x, y in zip(V1, V2)]
+        print(f"Add Vector is : {res}")
 
     @staticmethod
     def sous_vec(V1: list[float], V2: list[float]) -> None:
         """Method to subtract two vectors."""
-        print(f"Sous Vector is : {[float(x) - float(y) for x, y in zip(V1, V2)]}")
+        res = [float(x) - float(y) for x, y in zip(V1, V2)]
+        print(f"Sous Vector is : {res}")
