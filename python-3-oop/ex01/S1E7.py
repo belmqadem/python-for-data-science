@@ -8,16 +8,12 @@ class Baratheon(Character):
         self,
         first_name: str,
         is_alive=True,
-        family_name="Baratheon",
-        eyes="brown",
-        hairs="dark",
     ):
         """Constructor of Baratheon class."""
-        self.first_name = first_name
-        self.is_alive = is_alive
-        self.family_name = family_name
-        self.eyes = eyes
-        self.hairs = hairs
+        super().__init__(first_name, is_alive)
+        self.family_name = "Baratheon"
+        self.eyes = "brown"
+        self.hairs = "dark"
 
     def __str__(self):
         """String representation of Baratheon character."""
@@ -39,16 +35,12 @@ class Lannister(Character):
         self,
         first_name: str,
         is_alive=True,
-        family_name="Lannister",
-        eyes="blue",
-        hairs="light",
     ):
         """Constructor of Lannister class."""
-        self.first_name = first_name
-        self.is_alive = is_alive
-        self.family_name = family_name
-        self.eyes = eyes
-        self.hairs = hairs
+        super().__init__(first_name, is_alive)
+        self.family_name = "Lannister"
+        self.eyes = "blue"
+        self.hairs = "light"
 
     def __str__(self):
         """String representation of Lannister character."""
@@ -58,10 +50,10 @@ class Lannister(Character):
         """Official string representation of Lannister character."""
         return f"Vector: {self.family_name, self.eyes, self.hairs}"
 
-    @staticmethod
-    def create_lannister(first_name: str, is_alive: bool):
-        """Static method to create a Lannister character."""
-        return Lannister(first_name, is_alive)
+    @classmethod
+    def create_lannister(cls, first_name: str, is_alive=True):
+        """Class method to create a Lannister character."""
+        return cls(first_name, is_alive)
 
     def die(self):
         """Method to set is_alive to false."""
