@@ -4,19 +4,14 @@ from abc import ABC, abstractmethod
 class Character(ABC):
     """An abstract base class for all characters."""
 
-    def __init__(self, first_name: str, is_alive=True):
+    def __init__(self, first_name: str, is_alive: bool = True):
         """Constructor of Character class."""
         self.first_name = first_name
         self.is_alive = is_alive
 
-    def toggleHealthState(self):
-        """Method to change health state for a character."""
-        self.is_alive = not self.is_alive
-
     @abstractmethod
     def die(self):
         """Abstract method to be implemented by subclasses."""
-        pass
 
 
 class Stark(Character):
