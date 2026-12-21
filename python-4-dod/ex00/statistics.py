@@ -2,10 +2,12 @@ from typing import Any
 
 
 def ft_mean(arr, n) -> float:
+    """Calculate the mean of an array."""
     return sum(arr) / n
 
 
 def ft_percentile(sorted_arr, p) -> float:
+    """Calculate the p-th percentile of a sorted array."""
     i = (len(sorted_arr) - 1) * p
     lo = int(i)
     hi = min(lo + 1, len(sorted_arr) - 1)
@@ -13,6 +15,7 @@ def ft_percentile(sorted_arr, p) -> float:
 
 
 def ft_median(sorted_arr, n) -> float:
+    """Calculate the median of a sorted array."""
     mid = n // 2
     if n % 2 == 0:
         return (sorted_arr[mid - 1] + sorted_arr[mid]) / 2
@@ -20,19 +23,23 @@ def ft_median(sorted_arr, n) -> float:
 
 
 def ft_quartile(sorted_arr) -> list:
+    """Calculate the first and third quartiles of a sorted array."""
     return [ft_percentile(sorted_arr, 0.25), ft_percentile(sorted_arr, 0.75)]
 
 
 def ft_variance(arr, n) -> float:
+    """Calculate the variance of an array."""
     mean = ft_mean(arr, n)
     return sum((x - mean) ** 2 for x in arr) / n
 
 
 def ft_std(arr, n) -> float:
+    """Calculate the standard deviation of an array."""
     return ft_variance(arr, n) ** 0.5
 
 
 def ft_statistics(*args: Any, **kwargs: Any) -> None:
+    """Calculate and print statistical measures based on provided arguments."""
     sorted_arr = sorted(args)
     n = len(args)
 
