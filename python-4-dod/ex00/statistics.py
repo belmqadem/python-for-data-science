@@ -51,15 +51,15 @@ def ft_statistics(*args: Any, **kwargs: Any) -> None:
             continue
 
         if val == "mean":
-            print(f"mean: {ft_mean(args, n)}")
+            print(f"mean : {ft_mean(args, n)}")
         elif val == "median":
-            print(f"median: {ft_median(sorted_arr, n)}")
+            print(f"median : {ft_median(sorted_arr, n)}")
         elif val == "quartile":
-            print(f"quartile: {ft_quartile(sorted_arr)}")
+            print(f"quartile : {ft_quartile(sorted_arr)}")
         elif val == "var":
-            print(f"var: {ft_variance(args, n)}")
+            print(f"var : {ft_variance(args, n)}")
         elif val == "std":
-            print(f"std: {ft_std(args, n)}")
+            print(f"std : {ft_std(args, n)}")
 
 
 if __name__ == '__main__':
