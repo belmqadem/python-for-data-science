@@ -63,4 +63,4 @@ def ft_statistics(*args: Any, **kwargs: Any) -> None:
 
 
 if __name__ == '__main__':
-    ft_statistics(10, 12, 2, name="mean", age="median")
+    pass
